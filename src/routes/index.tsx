@@ -10,9 +10,9 @@ import { CountUp } from "@/components/site/CountUp";
 import { Magnetic } from "@/components/site/Magnetic";
 import { Testimonials } from "@/components/site/Testimonials";
 import { SplitReveal } from "@/components/site/SplitReveal";
-import { PHONE, PHONE_TEL, PHONE_WA, projects, services, beforeAfter } from "@/components/site/data";
+import { PHONE, PHONE_TEL, PHONE_WA, projects, services, cities, beforeAfter } from "@/components/site/data";
 import { accentStyles } from "@/components/site/accent";
-import { pageHead, SITE_URL } from "@/lib/seo";
+import { pageHead, SITE_URL, OG_IMAGE } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -30,18 +30,44 @@ export const Route = createFileRoute("/")({
           "@type": "ProfessionalService",
           "@id": `${SITE_URL}/#business`,
           name: "Najah Web",
+          image: OG_IMAGE,
           description:
             "Création de sites web, boutiques en ligne et applications sur mesure à Casablanca.",
           url: SITE_URL,
           telephone: PHONE,
           priceRange: "3500 MAD - sur devis",
-          areaServed: ["Casablanca", "Maroc"],
+          areaServed: [...cities.map((c) => ({ "@type": "City", name: c.name })), { "@type": "Country", name: "Maroc" }],
           address: { "@type": "PostalAddress", addressLocality: "Casablanca", addressCountry: "MA" },
+          geo: { "@type": "GeoCoordinates", latitude: 33.5731, longitude: -7.5898 },
           openingHoursSpecification: {
             "@type": "OpeningHoursSpecification",
             dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
             opens: "09:00",
             closes: "20:00",
+          },
+          contactPoint: {
+            "@type": "ContactPoint",
+            telephone: PHONE,
+            contactType: "customer service",
+            areaServed: "MA",
+            availableLanguage: ["French", "Arabic"],
+          },
+          knowsAbout: [
+            "Création de site web",
+            "Site vitrine",
+            "E-commerce",
+            "Développement web sur mesure",
+            "Référencement SEO",
+            "Cybersécurité",
+          ],
+          knowsLanguage: ["fr", "ar"],
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Services Najah Web",
+            itemListElement: services.map((s) => ({
+              "@type": "Offer",
+              itemOffered: { "@type": "Service", name: s.title, provider: { "@id": `${SITE_URL}/#business` } },
+            })),
           },
         }),
       },

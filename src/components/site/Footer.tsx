@@ -8,6 +8,7 @@ const links = [
   { to: "/services", label: "Services" },
   { to: "/prix-creation-site-web-maroc", label: "Tarifs & prix" },
   { to: "/methode", label: "Méthode" },
+  { to: "/blog", label: "Blog" },
   { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ] as const;
