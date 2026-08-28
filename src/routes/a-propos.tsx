@@ -65,11 +65,14 @@ function AboutPage() {
               N
             </span>
             <p className="text-base leading-relaxed text-muted-foreground">
+              <strong className="font-semibold text-foreground">
+                Najah Web est un développeur web freelance basé à Casablanca, spécialisé dans la
+                création de sites web pour entreprises et indépendants au Maroc.
+              </strong>{" "}
               Je conçois et développe des sites vitrines, boutiques en ligne et applications sur
-              mesure pour des entreprises et indépendants au Maroc. Avant de me spécialiser dans la
-              création de sites web, ma formation d'ingénieur en cybersécurité m'a appris à penser
-              en termes de risques, de failles et de protection des données — un réflexe que
-              j'applique à chaque projet, sans surcoût.
+              mesure. Avant de me spécialiser dans la création de sites web, ma formation
+              d'ingénieur en cybersécurité m'a appris à penser en termes de risques, de failles et
+              de protection des données — un réflexe que j'applique à chaque projet, sans surcoût.
             </p>
           </div>
         </section>

@@ -451,4 +451,8 @@ export const faqs = [
     q: "Combien de révisions sont incluses ?",
     a: "Deux séries de révisions sont incluses sur la maquette avant le développement, pour ajuster le design et les textes. Des retouches ponctuelles après la mise en ligne sont possibles pendant la période de suivi.",
   },
+  {
+    q: "Pourquoi choisir un développeur web freelance plutôt qu'une agence à Casablanca ?",
+    a: "Najah Web est un développeur web freelance basé à Casablanca : vous parlez directement à la personne qui conçoit et code votre site, sans intermédiaire ni frais d'agence. Résultat concret : des délais plus courts, un tarif plus juste, et un seul interlocuteur du premier appel jusqu'à la mise en ligne.",
+  },
 ];

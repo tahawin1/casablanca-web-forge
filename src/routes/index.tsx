@@ -112,8 +112,8 @@ function Index() {
             </SplitReveal>
             <Reveal delay={160}>
               <p className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
-                Sites vitrines, boutiques en ligne et applications sur mesure. Livrés vite, pensés
-                pour convertir, optimisés pour Google.
+                Développeur web freelance à Casablanca : sites vitrines, boutiques en ligne et
+                applications sur mesure. Livrés vite, pensés pour convertir, optimisés pour Google.
               </p>
             </Reveal>
 
