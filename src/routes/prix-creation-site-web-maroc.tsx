@@ -12,7 +12,7 @@ import { pageHead, breadcrumbLd } from "@/lib/seo";
 const faqs = [
   {
     q: "Combien coûte un site web au Maroc en 2026 ?",
-    a: "Un site vitrine simple démarre autour de 3 500 DH, une boutique en ligne autour de 8 000 DH, et une application sur mesure se chiffre sur devis selon la complexité. Les tarifs varient beaucoup d'un prestataire à l'autre selon l'expérience, le design et ce qui est réellement inclus.",
+    a: "Un site vitrine simple démarre autour de 2 450 DH, une boutique en ligne autour de 5 600 DH, et une application sur mesure se chiffre sur devis selon la complexité. Les tarifs varient beaucoup d'un prestataire à l'autre selon l'expérience, le design et ce qui est réellement inclus.",
   },
   {
     q: "Pourquoi certaines agences facturent 15 000 DH ou plus pour un site vitrine ?",

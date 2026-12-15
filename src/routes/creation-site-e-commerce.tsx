@@ -11,7 +11,7 @@ export const Route = createFileRoute("/creation-site-e-commerce")({
     ...pageHead({
       title: "Création de site e-commerce à Casablanca | Najah Web",
       description:
-        "Création de boutique en ligne au Maroc : catalogue, paiement, livraison et gestion des stocks. Site e-commerce à partir de 8 000 DH, livré en 2 à 4 semaines.",
+        "Création de boutique en ligne au Maroc : catalogue, paiement, livraison et gestion des stocks. Site e-commerce à partir de 5 600 DH, livré en 2 à 4 semaines.",
       path: "/creation-site-e-commerce",
       keywords: kw(KW_ECOMMERCE, KW_CREATION),
     }),

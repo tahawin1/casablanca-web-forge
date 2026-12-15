@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
             "Création de sites web, boutiques en ligne et applications sur mesure à Casablanca.",
           url: SITE_URL,
           telephone: PHONE,
-          priceRange: "3500 MAD - sur devis",
+          priceRange: "2450 MAD - sur devis",
           areaServed: [...cities.map((c) => ({ "@type": "City", name: c.name })), { "@type": "Country", name: "Maroc" }],
           address: { "@type": "PostalAddress", addressLocality: "Casablanca", addressCountry: "MA" },
           geo: { "@type": "GeoCoordinates", latitude: 33.5731, longitude: -7.5898 },

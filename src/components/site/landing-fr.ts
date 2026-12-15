@@ -3,7 +3,7 @@ import { mk, type LandingPage } from "./landing-types";
 const SITE_F = "Devis gratuit sous 24h.";
 const q = (n: string) => ({
   q: `Combien coûte ${n} ?`,
-  a: `Le prix dépend du nombre de pages, des fonctionnalités et de vos contenus. Un site vitrine démarre à 3 500 DH, une boutique en ligne à 8 000 DH, et un projet sur mesure est chiffré sur devis. ${SITE_F}`,
+  a: `Le prix dépend du nombre de pages, des fonctionnalités et de vos contenus. Un site vitrine démarre à 2 450 DH, une boutique en ligne à 5 600 DH, et un projet sur mesure est chiffré sur devis. ${SITE_F}`,
 });
 
 // ---------- Services web ----------
@@ -12,12 +12,12 @@ export const frServices: LandingPage[] = [
     group: "service", slug: "developpeur-web-freelance-maroc", eyebrow: "Développeur freelance",
     title: "Développeur web freelance au Maroc",
     intro: "Un seul interlocuteur, de l'idée à la mise en ligne : je suis développeur web freelance à Casablanca et je réalise votre site vitrine, votre boutique en ligne ou votre application sur mesure, avec un prix clair et un devis sous 24h.",
-    features: ["Un interlocuteur unique pendant tout le projet", "Prix fixe annoncé, sans frais cachés", "Site vitrine dès 3 500 DH, boutique en ligne dès 8 000 DH", "Communication directe par téléphone et WhatsApp", "Le site, le nom de domaine et le code vous appartiennent", "Maintenance possible de 300 à 500 DH par mois"],
+    features: ["Un interlocuteur unique pendant tout le projet", "Prix fixe annoncé, sans frais cachés", "Site vitrine dès 2 450 DH, boutique en ligne dès 5 600 DH", "Communication directe par téléphone et WhatsApp", "Le site, le nom de domaine et le code vous appartiennent", "Maintenance possible de 210 à 350 DH par mois"],
     faqs: [
       { q: "Pourquoi choisir un développeur freelance plutôt qu'une agence ?", a: "Vous échangez directement avec la personne qui réalise le travail, sans intermédiaire ni frais de structure. C'est idéal pour les projets de petite et moyenne taille." },
       { q: "Travaillez-vous avec des clients hors de Casablanca ?", a: "Oui, partout au Maroc et à l'international, à distance par téléphone, WhatsApp et visioconférence." },
     ],
-    t: "Développeur web freelance au Maroc | Casablanca | Najah Web", d: "Développeur web freelance au Maroc, basé à Casablanca : sites vitrines dès 3 500 DH, boutiques en ligne et applications sur mesure. Devis gratuit sous 24h.",
+    t: "Développeur web freelance au Maroc | Casablanca | Najah Web", d: "Développeur web freelance au Maroc, basé à Casablanca : sites vitrines dès 2 450 DH, boutiques en ligne et applications sur mesure. Devis gratuit sous 24h.",
     k: ["développeur web freelance Maroc", "développeur web freelance Casablanca", "freelance web Maroc", "webmaster freelance Casablanca", "développeur web Maroc", "recruter développeur web Maroc"],
     alt: { en: "/en/freelance-web-developer-morocco" },
   }),
@@ -63,13 +63,13 @@ export const frServices: LandingPage[] = [
     group: "service", slug: "maintenance-site-web-casablanca", eyebrow: "Maintenance", accent: "amber",
     title: "Maintenance de site web à Casablanca",
     intro: "Votre site reste rapide, sécurisé et à jour sans que vous ayez à y penser : sauvegardes, mises à jour, surveillance, corrections et petites modifications de contenu, pour un forfait mensuel simple.",
-    price: "300 à 500 DH / mois", delay: "démarrage immédiat",
+    price: "210 à 350 DH / mois", delay: "démarrage immédiat",
     features: ["Hébergement, nom de domaine et certificat SSL", "Sauvegardes régulières et restauration", "Mises à jour de sécurité", "Surveillance de la disponibilité du site", "Corrections de bugs", "Petites modifications de contenu sur demande"],
     faqs: [
-      { q: "Que comprend la maintenance mensuelle ?", a: "Hébergement, sauvegardes, mises à jour, surveillance et support. Le forfait est de 300 à 500 DH par mois selon la taille du site." },
+      { q: "Que comprend la maintenance mensuelle ?", a: "Hébergement, sauvegardes, mises à jour, surveillance et support. Le forfait est de 210 à 350 DH par mois selon la taille du site." },
       { q: "Puis-je faire maintenir un site que vous n'avez pas créé ?", a: "Oui, après un rapide audit de votre site, je peux en assurer la maintenance ou le migrer vers un hébergement plus fiable." },
     ],
-    t: "Maintenance de site web à Casablanca dès 300 DH/mois | Najah Web", d: "Maintenance de site web à Casablanca : sauvegardes, mises à jour, sécurité et support pour 300 à 500 DH par mois. Développeur web freelance.",
+    t: "Maintenance de site web à Casablanca dès 210 DH/mois | Najah Web", d: "Maintenance de site web à Casablanca : sauvegardes, mises à jour, sécurité et support pour 210 à 350 DH par mois. Développeur web freelance.",
     k: ["maintenance site web Casablanca", "maintenance site internet Maroc", "infogérance site web", "mise à jour site web", "support site web Maroc", "sauvegarde site web"],
   }),
   mk({
@@ -126,13 +126,13 @@ export const frServices: LandingPage[] = [
   mk({
     group: "service", slug: "site-web-pas-cher-maroc", eyebrow: "Tarifs accessibles",
     title: "Site web pas cher au Maroc : qualité et prix justes",
-    intro: "Un site professionnel n'a pas besoin de coûter une fortune. Je propose des tarifs clairs à partir de 3 500 DH pour un site vitrine, sans frais cachés, avec domaine et hébergement la première année.",
-    features: ["Tarif de départ affiché : 3 500 DH pour un site vitrine", "Domaine et hébergement inclus la première année", "Livraison en 7 à 10 jours", "2 séries de révisions incluses", "Aucun frais caché, devis détaillé", "Le site et le code vous appartiennent"],
+    intro: "Un site professionnel n'a pas besoin de coûter une fortune. Je propose des tarifs clairs à partir de 2 450 DH pour un site vitrine, sans frais cachés, avec domaine et hébergement la première année.",
+    features: ["Tarif de départ affiché : 2 450 DH pour un site vitrine", "Domaine et hébergement inclus la première année", "Livraison en 7 à 10 jours", "2 séries de révisions incluses", "Aucun frais caché, devis détaillé", "Le site et le code vous appartiennent"],
     faqs: [
       { q: "Pourquoi un tel écart de prix entre prestataires ?", a: "Selon l'expérience, le design et ce qui est réellement inclus (SEO, révisions, hébergement), les prix varient beaucoup. Je détaille toujours ce qui est compris." },
       { q: "Y a-t-il des frais cachés ?", a: "Non. Le devis précise ce qui est inclus et ce qui ne l'est pas, par exemple la rédaction des textes ou les photos professionnelles." },
     ],
-    t: "Site web pas cher au Maroc dès 3 500 DH | Najah Web", d: "Site web pas cher au Maroc : site vitrine professionnel dès 3 500 DH, domaine et hébergement inclus la première année, livraison en 7 à 10 jours.",
+    t: "Site web pas cher au Maroc dès 2 450 DH | Najah Web", d: "Site web pas cher au Maroc : site vitrine professionnel dès 2 450 DH, domaine et hébergement inclus la première année, livraison en 7 à 10 jours.",
     k: ["site web pas cher Maroc", "création site internet pas cher", "site vitrine pas cher Maroc", "tarif site internet Casablanca", "site web économique Maroc"],
   }),
   mk({

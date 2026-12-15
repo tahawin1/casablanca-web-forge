@@ -152,7 +152,7 @@ export const services: {
 }[] = [
   {
     title: "Site vitrine",
-    price: "à partir de 3 500 DH",
+    price: "à partir de 2 450 DH",
     text: "Présence en ligne claire et crédible : présentation, services, galerie, contact et Google Maps.",
     items: [
       "5 à 8 pages",
@@ -167,7 +167,7 @@ export const services: {
   },
   {
     title: "Boutique en ligne",
-    price: "à partir de 8 000 DH",
+    price: "à partir de 5 600 DH",
     text: "Vendez vos produits en ligne : catalogue, filtres, panier, paiement et livraison partout au Maroc.",
     items: [
       "Catalogue illimité",
@@ -193,7 +193,7 @@ export const services: {
 ];
 
 export const maintenance = {
-  price: "300 à 500 DH / mois",
+  price: "210 à 350 DH / mois",
   text: "Pour ne jamais avoir à vous soucier de votre site après la livraison.",
   items: [
     "Hébergement et nom de domaine",
@@ -302,7 +302,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
     title: "Création de site vitrine à Casablanca",
     intro:
       "Un site vitrine professionnel présente clairement votre activité et donne envie de vous contacter. Idéal pour les indépendants, cabinets, artisans et petites entreprises qui veulent une présence en ligne crédible, sans complexité inutile.",
-    price: "à partir de 3 500 DH",
+    price: "à partir de 2 450 DH",
     delay: "7 à 10 jours",
     accent: "teal",
     features: [
@@ -333,7 +333,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
     title: "Création de site e-commerce à Casablanca",
     intro:
       "Vendez vos produits en ligne 24h/24 avec une boutique e-commerce complète : catalogue, panier, paiement compatible CMI et livraison via Amana ou le transporteur de votre choix, partout au Maroc. Une structure pensée pour convertir vos visiteurs en clients, pas juste pour être jolie.",
-    price: "à partir de 8 000 DH",
+    price: "à partir de 5 600 DH",
     delay: "2 à 4 semaines",
     accent: "amber",
     features: [
@@ -395,7 +395,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
     title: "Refonte de site web à Casablanca",
     intro:
       "Site lent, design daté, mal adapté au mobile ou invisible sur Google ? Je modernise votre site existant : nouveau design, meilleures performances et structure optimisée pour le référencement, sans repartir de zéro sur votre contenu.",
-    price: "à partir de 3 500 DH",
+    price: "à partir de 2 450 DH",
     delay: "7 à 10 jours",
     accent: "teal",
     features: [
@@ -426,7 +426,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
     title: "Services web au Maroc : site, application, SEO et maintenance",
     intro:
       "Tous vos besoins web au même endroit : création de site internet, boutique en ligne, application web sur mesure, référencement SEO, hébergement, nom de domaine .ma et maintenance. Un seul interlocuteur à Casablanca, pour les entreprises de tout le Maroc et de l'étranger.",
-    price: "à partir de 3 500 DH",
+    price: "à partir de 2 450 DH",
     delay: "selon le projet",
     accent: "amber",
     features: [
@@ -436,7 +436,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
       "Refonte et redesign de site existant, sans perte de positionnement",
       "Optimisation de la vitesse et des Core Web Vitals",
       "Hébergement, nom de domaine .ma ou .com, certificat SSL et sauvegardes",
-      "Maintenance, mises à jour de sécurité et support (300 à 500 DH par mois)",
+      "Maintenance, mises à jour de sécurité et support (210 à 350 DH par mois)",
       "Design UI/UX, site multilingue français / arabe, intégration WhatsApp et paiement en ligne",
     ],
     faqs: [
@@ -446,7 +446,7 @@ export const serviceLandings: ServiceLandingInfo[] = [
       },
       {
         q: "Combien coûte la création d'un site web au Maroc ?",
-        a: "Un site vitrine démarre à 3 500 DH, une boutique en ligne à 8 000 DH et une application sur mesure est chiffrée sur devis. La maintenance mensuelle coûte entre 300 et 500 DH. Le devis est gratuit sous 24h.",
+        a: "Un site vitrine démarre à 2 450 DH, une boutique en ligne à 5 600 DH et une application sur mesure est chiffrée sur devis. La maintenance mensuelle coûte entre 210 et 350 DH. Le devis est gratuit sous 24h.",
       },
       {
         q: "Faites-vous du référencement SEO à Casablanca ?",

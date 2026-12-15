@@ -26,9 +26,9 @@ type Input = Omit<ServiceLandingInfo, "price" | "delay" | "accent"> &
   };
 
 const DEFAULTS: Record<Lang, { price: string; delay: string }> = {
-  fr: { price: "à partir de 3 500 DH", delay: "7 à 10 jours" },
-  en: { price: "from 3,500 MAD", delay: "7 to 10 days" },
-  ar: { price: "ابتداءً من 3500 درهم", delay: "من 7 إلى 10 أيام" },
+  fr: { price: "à partir de 2 450 DH", delay: "7 à 10 jours" },
+  en: { price: "from 2,450 MAD", delay: "7 to 10 days" },
+  ar: { price: "ابتداءً من 2450 درهم", delay: "من 7 إلى 10 أيام" },
 };
 
 export function mk(i: Input): LandingPage {

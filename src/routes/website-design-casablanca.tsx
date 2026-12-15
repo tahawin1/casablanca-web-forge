@@ -45,12 +45,12 @@ export const Route = createFileRoute("/website-design-casablanca")({
 const offers = [
   {
     title: "Business website",
-    price: "from 3,500 MAD",
+    price: "from 2,450 MAD",
     text: "A clean, professional website that presents your business and turns visitors into leads.",
   },
   {
     title: "Online store",
-    price: "from 8,000 MAD",
+    price: "from 5,600 MAD",
     text: "Full e-commerce: product catalog, cart, payment and delivery across Morocco.",
   },
   {
