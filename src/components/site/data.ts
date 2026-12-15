@@ -420,6 +420,48 @@ export const serviceLandings: ServiceLandingInfo[] = [
       },
     ],
   },
+  {
+    slug: "services-web-maroc",
+    eyebrow: "Services web",
+    title: "Services web au Maroc : site, application, SEO et maintenance",
+    intro:
+      "Tous vos besoins web au même endroit : création de site internet, boutique en ligne, application web sur mesure, référencement SEO, hébergement, nom de domaine .ma et maintenance. Un seul interlocuteur à Casablanca, pour les entreprises de tout le Maroc et de l'étranger.",
+    price: "à partir de 3 500 DH",
+    delay: "selon le projet",
+    accent: "amber",
+    features: [
+      "Création de site vitrine, de site e-commerce et de blog professionnel",
+      "Développement d'applications web sur mesure : réservation, espace client, CRM, SaaS, API",
+      "Référencement SEO naturel et SEO local (Google Business Profile, Google Maps)",
+      "Refonte et redesign de site existant, sans perte de positionnement",
+      "Optimisation de la vitesse et des Core Web Vitals",
+      "Hébergement, nom de domaine .ma ou .com, certificat SSL et sauvegardes",
+      "Maintenance, mises à jour de sécurité et support (300 à 500 DH par mois)",
+      "Design UI/UX, site multilingue français / arabe, intégration WhatsApp et paiement en ligne",
+    ],
+    faqs: [
+      {
+        q: "Quels services web proposez-vous au Maroc ?",
+        a: "Création de site vitrine, de boutique en ligne et d'application web sur mesure, refonte de site, référencement SEO, hébergement, nom de domaine, maintenance et accompagnement. Je travaille depuis Casablanca pour des clients partout au Maroc et à l'international.",
+      },
+      {
+        q: "Combien coûte la création d'un site web au Maroc ?",
+        a: "Un site vitrine démarre à 3 500 DH, une boutique en ligne à 8 000 DH et une application sur mesure est chiffrée sur devis. La maintenance mensuelle coûte entre 300 et 500 DH. Le devis est gratuit sous 24h.",
+      },
+      {
+        q: "Faites-vous du référencement SEO à Casablanca ?",
+        a: "Oui. Chaque site livré inclut un SEO technique de base : balises, vitesse, mobile, données structurées et sitemap. Le SEO local (Google Business Profile, pages par ville) et la rédaction d'articles sont proposés en complément.",
+      },
+      {
+        q: "Travaillez-vous avec des clients hors de Casablanca ?",
+        a: "Oui. Le travail se fait à distance (appel, WhatsApp, visio), pour des clients à Rabat, Marrakech, Fès, Tanger, Agadir et partout dans le monde.",
+      },
+      {
+        q: "Quelles technologies utilisez-vous ?",
+        a: "React, TypeScript, Node.js et des bases de données modernes pour le sur mesure, avec un hébergement rapide et sécurisé. Le choix est adapté à votre besoin et à votre budget.",
+      },
+    ],
+  },
 ];
 
 export const faqs = [

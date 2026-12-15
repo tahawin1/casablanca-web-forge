@@ -14,6 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { WhatsAppFloat } from "../components/site/WhatsAppFloat";
 import { Preloader } from "../components/site/Preloader";
 import { Starfield } from "../components/site/Starfield";
+import { kw, KW_ALL } from "../lib/keywords";
 import { OG_IMAGE, SITE_NAME, GA_MEASUREMENT_ID } from "../lib/seo";
 
 function NotFoundComponent() {
@@ -88,7 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Création de sites web à Casablanca : sites vitrines, boutiques en ligne et applications sur mesure, rapides et optimisés pour Google. Devis gratuit.",
       },
-      { name: "keywords", content: "création site web Casablanca, création de site web freelance Casablanca, développeur web freelance Casablanca, développeur web Maroc, prix création site web Maroc, création site internet, site vitrine, boutique en ligne, agence web Casablanca" },
+      { name: "keywords", content: kw(KW_ALL) },
       { property: "og:title", content: "Création de site web à Casablanca | " + SITE_NAME },
       {
         property: "og:description",

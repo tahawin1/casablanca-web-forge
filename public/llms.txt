@@ -7,6 +7,7 @@
 - Création de site e-commerce / boutique en ligne (à partir de 8 000 DH) : https://www.najahweb.ma/creation-site-e-commerce
 - Création d'application web sur mesure (sur devis) : https://www.najahweb.ma/creation-application-web
 - Refonte de site web existant : https://www.najahweb.ma/refonte-site-web
+- Services web au Maroc (vue d'ensemble : site, application, SEO, hébergement, maintenance) : https://www.najahweb.ma/services-web-maroc
 - Tarifs détaillés : https://www.najahweb.ma/prix-creation-site-web-maroc
 
 ## Zones desservies
@@ -20,6 +21,13 @@
 - Méthode de travail (4 étapes) : https://www.najahweb.ma/methode
 - Réalisations et études de cas clients : https://www.najahweb.ma/realisations
 - Questions fréquentes : https://www.najahweb.ma/faq
+
+## Blog
+- Agence web ou freelance à Casablanca : https://www.najahweb.ma/blog/agence-web-ou-freelance-casablanca
+- Pourquoi mon site n'apparaît pas sur Google : https://www.najahweb.ma/blog/pourquoi-mon-site-napparait-pas-sur-google
+
+## Version détaillée pour les assistants IA
+- https://www.najahweb.ma/llms-full.txt
 
 ## Contact
 - Devis gratuit sous 24h : https://www.najahweb.ma/contact

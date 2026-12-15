@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ServiceLanding } from "@/components/site/ServiceLanding";
 import { serviceLandings } from "@/components/site/data";
 import { pageHead, breadcrumbLd } from "@/lib/seo";
+import { kw, KW_CREATION, KW_VITRINE, KW_ECOMMERCE, KW_APPLICATION, KW_SERVICES_WEB, KW_VILLES } from "@/lib/keywords";
 
 const service = serviceLandings.find((s) => s.slug === "creation-application-web")!;
 
@@ -12,6 +13,7 @@ export const Route = createFileRoute("/creation-application-web")({
       description:
         "Développement d'applications web sur mesure : réservation en ligne, espace client, outil métier. Cahier des charges, développement dédié, devis gratuit sous 24h.",
       path: "/creation-application-web",
+      keywords: kw(KW_APPLICATION, KW_SERVICES_WEB),
     }),
     scripts: [
       {

@@ -7,16 +7,20 @@ export function pageHead({
   title,
   description,
   path,
+  keywords,
 }: {
   title: string;
   description: string;
   path: string;
+  keywords?: string;
 }) {
   const url = `${SITE_URL}${path}`;
   return {
     meta: [
       { title },
       { name: "description", content: description },
+      ...(keywords ? [{ name: "keywords", content: keywords }] : []),
+      { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },

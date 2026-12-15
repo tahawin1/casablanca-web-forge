@@ -24,7 +24,10 @@ import { Route as MethodeRouteImport } from './routes/methode'
 import { Route as PrixCreationSiteWebMarocRouteImport } from './routes/prix-creation-site-web-maroc'
 import { Route as RefonteSiteWebRouteImport } from './routes/refonte-site-web'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as ServicesWebMarocRouteImport } from './routes/services-web-maroc'
 import { Route as WebsiteDesignCasablancaRouteImport } from './routes/website-design-casablanca'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as RealisationsIndexRouteImport } from './routes/realisations/index'
 import { Route as RealisationsSlugRouteImport } from './routes/realisations/$slug'
 
@@ -106,9 +109,24 @@ const ServicesRoute = ServicesRouteImport.update({
   path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesWebMarocRoute = ServicesWebMarocRouteImport.update({
+  id: '/services-web-maroc',
+  path: '/services-web-maroc',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WebsiteDesignCasablancaRoute = WebsiteDesignCasablancaRouteImport.update({
   id: '/website-design-casablanca',
   path: '/website-design-casablanca',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RealisationsIndexRoute = RealisationsIndexRouteImport.update({
@@ -138,8 +156,11 @@ export interface FileRoutesByFullPath {
   '/prix-creation-site-web-maroc': typeof PrixCreationSiteWebMarocRoute
   '/refonte-site-web': typeof RefonteSiteWebRoute
   '/services': typeof ServicesRoute
+  '/services-web-maroc': typeof ServicesWebMarocRoute
   '/website-design-casablanca': typeof WebsiteDesignCasablancaRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/realisations/$slug': typeof RealisationsSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/realisations/': typeof RealisationsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -158,8 +179,11 @@ export interface FileRoutesByTo {
   '/prix-creation-site-web-maroc': typeof PrixCreationSiteWebMarocRoute
   '/refonte-site-web': typeof RefonteSiteWebRoute
   '/services': typeof ServicesRoute
+  '/services-web-maroc': typeof ServicesWebMarocRoute
   '/website-design-casablanca': typeof WebsiteDesignCasablancaRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/realisations/$slug': typeof RealisationsSlugRoute
+  '/blog': typeof BlogIndexRoute
   '/realisations': typeof RealisationsIndexRoute
 }
 export interface FileRoutesById {
@@ -179,8 +203,11 @@ export interface FileRoutesById {
   '/prix-creation-site-web-maroc': typeof PrixCreationSiteWebMarocRoute
   '/refonte-site-web': typeof RefonteSiteWebRoute
   '/services': typeof ServicesRoute
+  '/services-web-maroc': typeof ServicesWebMarocRoute
   '/website-design-casablanca': typeof WebsiteDesignCasablancaRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/realisations/$slug': typeof RealisationsSlugRoute
+  '/blog/': typeof BlogIndexRoute
   '/realisations/': typeof RealisationsIndexRoute
 }
 export interface FileRouteTypes {
@@ -201,8 +228,11 @@ export interface FileRouteTypes {
     | '/prix-creation-site-web-maroc'
     | '/refonte-site-web'
     | '/services'
+    | '/services-web-maroc'
     | '/website-design-casablanca'
+    | '/blog/$slug'
     | '/realisations/$slug'
+    | '/blog/'
     | '/realisations/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -221,8 +251,11 @@ export interface FileRouteTypes {
     | '/prix-creation-site-web-maroc'
     | '/refonte-site-web'
     | '/services'
+    | '/services-web-maroc'
     | '/website-design-casablanca'
+    | '/blog/$slug'
     | '/realisations/$slug'
+    | '/blog'
     | '/realisations'
   id:
     | '__root__'
@@ -241,8 +274,11 @@ export interface FileRouteTypes {
     | '/prix-creation-site-web-maroc'
     | '/refonte-site-web'
     | '/services'
+    | '/services-web-maroc'
     | '/website-design-casablanca'
+    | '/blog/$slug'
     | '/realisations/$slug'
+    | '/blog/'
     | '/realisations/'
   fileRoutesById: FileRoutesById
 }
@@ -262,8 +298,11 @@ export interface RootRouteChildren {
   PrixCreationSiteWebMarocRoute: typeof PrixCreationSiteWebMarocRoute
   RefonteSiteWebRoute: typeof RefonteSiteWebRoute
   ServicesRoute: typeof ServicesRoute
+  ServicesWebMarocRoute: typeof ServicesWebMarocRoute
   WebsiteDesignCasablancaRoute: typeof WebsiteDesignCasablancaRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   RealisationsSlugRoute: typeof RealisationsSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
   RealisationsIndexRoute: typeof RealisationsIndexRoute
 }
 
@@ -374,11 +413,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services-web-maroc': {
+      id: '/services-web-maroc'
+      path: '/services-web-maroc'
+      fullPath: '/services-web-maroc'
+      preLoaderRoute: typeof ServicesWebMarocRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/website-design-casablanca': {
       id: '/website-design-casablanca'
       path: '/website-design-casablanca'
       fullPath: '/website-design-casablanca'
       preLoaderRoute: typeof WebsiteDesignCasablancaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/realisations/': {
@@ -414,8 +474,11 @@ const rootRouteChildren: RootRouteChildren = {
   PrixCreationSiteWebMarocRoute: PrixCreationSiteWebMarocRoute,
   RefonteSiteWebRoute: RefonteSiteWebRoute,
   ServicesRoute: ServicesRoute,
+  ServicesWebMarocRoute: ServicesWebMarocRoute,
   WebsiteDesignCasablancaRoute: WebsiteDesignCasablancaRoute,
+  BlogSlugRoute: BlogSlugRoute,
   RealisationsSlugRoute: RealisationsSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
   RealisationsIndexRoute: RealisationsIndexRoute,
 }
 export const routeTree = rootRouteImport

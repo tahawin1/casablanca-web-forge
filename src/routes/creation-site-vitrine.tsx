@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ServiceLanding } from "@/components/site/ServiceLanding";
 import { serviceLandings } from "@/components/site/data";
 import { pageHead, breadcrumbLd } from "@/lib/seo";
+import { kw, KW_CREATION, KW_VITRINE, KW_ECOMMERCE, KW_APPLICATION, KW_SERVICES_WEB, KW_VILLES } from "@/lib/keywords";
 
 const service = serviceLandings.find((s) => s.slug === "creation-site-vitrine")!;
 
@@ -12,6 +13,7 @@ export const Route = createFileRoute("/creation-site-vitrine")({
       description:
         "Site vitrine professionnel pour indépendants et petites entreprises à Casablanca : 5 à 8 pages, responsive, référencement local, livré en 7 à 10 jours. Devis gratuit sous 24h.",
       path: "/creation-site-vitrine",
+      keywords: kw(KW_VITRINE, KW_CREATION),
     }),
     scripts: [
       {

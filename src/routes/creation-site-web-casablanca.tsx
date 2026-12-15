@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { CityLanding } from "@/components/site/CityLanding";
 import { cities, PHONE } from "@/components/site/data";
 import { pageHead, breadcrumbLd, SITE_URL } from "@/lib/seo";
+import { kw, KW_CREATION, KW_VITRINE, KW_ECOMMERCE, KW_APPLICATION, KW_SERVICES_WEB, KW_VILLES } from "@/lib/keywords";
 
 const city = cities.find((c) => c.slug === "casablanca")!;
 
@@ -12,6 +13,7 @@ export const Route = createFileRoute("/creation-site-web-casablanca")({
       description:
         "Développeur web basé à Casablanca : création de sites vitrines, boutiques en ligne et applications sur mesure pour les entreprises de la ville. Devis gratuit sous 24h.",
       path: "/creation-site-web-casablanca",
+      keywords: kw(KW_CREATION, KW_VILLES),
     }),
     scripts: [
       {
