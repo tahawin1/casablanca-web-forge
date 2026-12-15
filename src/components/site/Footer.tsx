@@ -18,7 +18,12 @@ export function Footer() {
     <footer className="border-t border-border bg-card/40">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-3">
         <div>
-          <Link to="/" className="flex items-center gap-2">
+          <Link
+            to="/"
+            aria-label="Najah Web, retour à l'accueil"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            className="flex min-h-11 w-fit items-center gap-2 pr-4"
+          >
             <span className="h-2 w-2 rounded-full bg-primary" />
             <span className="text-sm font-bold tracking-tight">Najah Web</span>
           </Link>

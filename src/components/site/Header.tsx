@@ -18,7 +18,12 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur">
       <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3">
-        <Link to="/" className="flex min-w-0 items-center gap-2">
+        <Link
+          to="/"
+          aria-label="Najah Web, retour à l'accueil"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="-my-3 flex min-h-11 w-fit min-w-0 items-center gap-2 py-3 pr-4"
+        >
           <span className="h-2 w-2 shrink-0 rounded-full bg-primary shadow-[0_0_12px_var(--primary)]" />
           <span className="truncate text-sm font-bold tracking-tight">Najah Web</span>
         </Link>
