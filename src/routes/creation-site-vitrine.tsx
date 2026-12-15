@@ -10,7 +10,7 @@ export const Route = createFileRoute("/creation-site-vitrine")({
     ...pageHead({
       title: "Création de site vitrine à Casablanca dès 3 500 DH | Najah Web",
       description:
-        "Site vitrine professionnel pour indépendants et petites entreprises à Casablanca : 5 à 8 pages, responsive, référencement local, livré en 7 à 10 jours.",
+        "Site vitrine professionnel pour indépendants et petites entreprises à Casablanca : 5 à 8 pages, responsive, référencement local, livré en 7 à 10 jours. Devis gratuit sous 24h.",
       path: "/creation-site-vitrine",
     }),
     scripts: [
