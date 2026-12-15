@@ -8,11 +8,15 @@ export function pageHead({
   description,
   path,
   keywords,
+  locale = "fr_MA",
+  alternates = [],
 }: {
   title: string;
   description: string;
   path: string;
   keywords?: string;
+  locale?: string;
+  alternates?: { hreflang: string; href: string }[];
 }) {
   const url = `${SITE_URL}${path}`;
   return {
@@ -27,13 +31,16 @@ export function pageHead({
       { property: "og:url", content: url },
       { property: "og:image", content: OG_IMAGE },
       { property: "og:site_name", content: SITE_NAME },
-      { property: "og:locale", content: "fr_MA" },
+      { property: "og:locale", content: locale },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: OG_IMAGE },
     ],
-    links: [{ rel: "canonical", href: url }],
+    links: [
+      { rel: "canonical", href: url },
+      ...alternates.map((a) => ({ rel: "alternate", hreflang: a.hreflang, href: a.href })),
+    ],
   };
 }
 

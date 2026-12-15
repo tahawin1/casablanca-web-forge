@@ -1,0 +1,81 @@
+import { mk, type LandingPage } from "./landing-types";
+
+// ---------- English ----------
+const en = (slug: string, eyebrow: string, title: string, intro: string, features: string[], faqs: { q: string; a: string }[], t: string, d: string, k: string[], extra: Partial<Parameters<typeof mk>[0]> = {}) =>
+  mk({ lang: "en", group: "en", slug, eyebrow, title, intro, features, faqs, t, d, k, ...extra });
+
+export const enPages: LandingPage[] = [
+  en("web-developer-morocco", "Web developer in Morocco", "Web developer in Morocco",
+    "I am a freelance web developer based in Casablanca. I build business websites, online stores and custom web applications for companies in Morocco and abroad, with clear pricing and a free quote within 24 hours.",
+    ["Business websites (5 to 8 pages) from 3,500 MAD", "Online stores with payment and delivery from 8,000 MAD", "Custom web applications on quote", "Fast, mobile-friendly and SEO-ready", "Domain name and hosting included the first year with a business website", "French, English and Arabic content on request"],
+    [{ q: "Do you work with clients outside Morocco?", a: "Yes. Projects are run remotely by phone, WhatsApp and video call, for clients in Morocco and abroad." }, { q: "How long does a website take?", a: "A business website is typically delivered in 7 to 10 days. Custom applications depend on the specification." }],
+    "Web Developer in Morocco | Freelance, Casablanca | Najah Web", "Freelance web developer in Morocco, based in Casablanca: business websites from 3,500 MAD, online stores and custom web apps. Free quote within 24h.",
+    ["web developer Morocco", "web developer Casablanca", "hire web developer Morocco", "web development Morocco", "freelance developer Casablanca"], { alt: { fr: "/developpeur-web-freelance-maroc" } }),
+  en("freelance-web-developer-morocco", "Freelance developer", "Freelance web developer in Morocco",
+    "Working with a freelance developer means one point of contact from the first call to delivery, direct communication and no agency overhead. I handle design, development, SEO basics and launch.",
+    ["Single point of contact for the whole project", "Clear fixed pricing, no hidden fees", "Free quote within 24 hours", "Two rounds of revisions included", "You own the domain name and the code once delivered and paid", "Ongoing maintenance from 300 to 500 MAD per month"],
+    [{ q: "Freelancer or agency: which is better?", a: "A freelancer offers direct communication and lower overhead, which suits small and medium projects. Very large projects with many contributors may suit an agency better." }, { q: "Can I reach you on WhatsApp?", a: "Yes, WhatsApp is the fastest way to reach me: +212 6 63 39 40 14." }],
+    "Freelance Web Developer Morocco | Najah Web", "Hire a freelance web developer in Morocco: websites, online stores and web apps with clear pricing and a free quote within 24 hours.",
+    ["freelance web developer Morocco", "freelance developer Casablanca", "hire freelance developer Morocco", "web freelancer Morocco"], { alt: { fr: "/blog/agence-web-ou-freelance-casablanca" } }),
+  en("custom-web-application-development-morocco", "Custom web apps", "Custom web application development in Morocco",
+    "Booking systems, client portals, dashboards, CRM and internal tools: I design and develop the web application that fits your business exactly, built with modern technologies such as React and TypeScript.",
+    ["Detailed specification before any development", "Custom development (React, TypeScript, databases)", "Secure user accounts and admin area", "Integration with your existing tools and APIs", "Training and support after delivery", "Source code and application belong to you once delivered and paid"],
+    [{ q: "How is a custom application priced?", a: "After a short discussion to define your needs, you receive a detailed quote within 24 hours, free and without commitment." }, { q: "What kinds of applications do you build?", a: "Booking platforms, stock management, CRM, client portals, dashboards and SaaS products." }],
+    "Custom Web Application Development in Morocco | Najah Web", "Custom web application development in Morocco: booking, CRM, dashboards, SaaS. Full-stack developer in Casablanca, free quote within 24h.",
+    ["custom web application development Morocco", "web app developer Morocco", "software development Casablanca", "SaaS development Morocco", "full stack developer Morocco"], { accent: "violet", price: "on quote", delay: "depends on the specification", alt: { fr: "/creation-application-web" } }),
+  en("ecommerce-website-development-morocco", "E-commerce", "E-commerce website development in Morocco",
+    "Sell online across Morocco: product catalogue, cart, secure payment, delivery management and order tracking, in a store that is fast on mobile and ready for Google.",
+    ["Unlimited product catalogue", "Payment and delivery options adapted to Morocco", "Stock and order management", "Mobile-first, fast checkout", "SEO-ready product pages", "Two rounds of revisions included"],
+    [{ q: "How much does an online store cost in Morocco?", a: "An online store starts from 8,000 MAD. The final price depends on the number of products and the features you need." }, { q: "Can I manage products myself?", a: "Yes, you get an admin area to add products, update prices and follow orders." }],
+    "E-commerce Website Development in Morocco from 8,000 MAD | Najah Web", "Online store development in Morocco from 8,000 MAD: catalogue, payment, delivery and stock management. Freelance developer in Casablanca.",
+    ["e-commerce website Morocco", "online store Morocco", "build online shop Morocco", "e-commerce developer Casablanca"], { accent: "amber", price: "from 8,000 MAD", delay: "2 to 4 weeks depending on scope", alt: { fr: "/creation-site-e-commerce" } }),
+  en("website-cost-morocco", "Pricing", "How much does a website cost in Morocco?",
+    "Pricing depends on what is included. At Najah Web, a business website starts from 3,500 MAD, an online store from 8,000 MAD, and a custom web application is quoted individually. Maintenance costs 300 to 500 MAD per month.",
+    ["Business website: from 3,500 MAD (5 to 8 pages)", "Online store: from 8,000 MAD", "Custom application: on quote", "Maintenance and hosting: 300 to 500 MAD per month", "Domain and hosting included the first year with a business website", "Free quote within 24 hours, no commitment"],
+    [{ q: "What affects the price of a website?", a: "The number of pages, the features (payment, booking, accounts), the design effort and what content you provide yourself." }, { q: "Are there hidden costs?", a: "No. The quote states what is included and what is not, for example copywriting or professional photography." }],
+    "Website Cost in Morocco: Prices from 3,500 MAD | Najah Web", "How much does a website cost in Morocco? Business sites from 3,500 MAD, online stores from 8,000 MAD, apps on quote. Transparent pricing.",
+    ["website cost Morocco", "web design prices Morocco", "how much does a website cost in Morocco", "website price Casablanca"], { alt: { fr: "/prix-creation-site-web-maroc" } }),
+];
+
+// ---------- العربية ----------
+const ar = (slug: string, eyebrow: string, title: string, intro: string, features: string[], faqs: { q: string; a: string }[], t: string, d: string, k: string[], extra: Partial<Parameters<typeof mk>[0]> = {}) =>
+  mk({ lang: "ar", group: "ar", slug, eyebrow, title, intro, features, faqs, t, d, k, ...extra });
+
+export const arPages: LandingPage[] = [
+  ar("tasmim-mawaqi-web-maroc", "تصميم مواقع الويب", "تصميم مواقع الويب في المغرب",
+    "أنا مطوّر ويب مستقل مقيم في الدار البيضاء. أصمّم وأطوّر مواقع تعريفية ومتاجر إلكترونية وتطبيقات ويب حسب الطلب للشركات والأفراد في المغرب وخارجه، بتصميم عصري وسريع ومتوافق مع الهاتف ومحركات البحث.",
+    ["موقع تعريفي من 5 إلى 8 صفحات", "تصميم متجاوب يعمل على الهاتف والحاسوب", "تحسين محركات البحث (SEO) المحلي", "نموذج اتصال وخريطة Google وزر واتساب", "اسم النطاق والاستضافة مشمولان في السنة الأولى", "تسليم خلال 7 إلى 10 أيام"],
+    [{ q: "كم يستغرق تصميم موقع ويب؟", a: "يتم تسليم الموقع التعريفي عادةً خلال 7 إلى 10 أيام، أما التطبيقات حسب الطلب فيتوقف الأجل على دفتر التحملات." }, { q: "هل يمكنني طلب عرض سعر مجاني؟", a: "نعم، عرض السعر مجاني وبدون التزام خلال 24 ساعة. اتصل أو راسلني على واتساب: ‎+212 6 63 39 40 14." }],
+    "تصميم مواقع الويب في المغرب | مطور ويب في الدار البيضاء | Najah Web", "تصميم مواقع الويب في المغرب: مواقع تعريفية ابتداءً من 3500 درهم، متاجر إلكترونية وتطبيقات ويب. مطور ويب مستقل في الدار البيضاء، عرض سعر مجاني خلال 24 ساعة.",
+    ["تصميم مواقع الويب المغرب", "تصميم موقع الكتروني المغرب", "مصمم مواقع الدار البيضاء", "مطور ويب المغرب", "شركة تصميم مواقع المغرب"], { alt: { fr: "/conception-site-web-maroc" } }),
+  ar("insha-mawqi-electroni-casablanca", "موقع إلكتروني", "إنشاء موقع إلكتروني في الدار البيضاء",
+    "تريد موقعًا إلكترونيًا احترافيًا لنشاطك في الدار البيضاء؟ أنشئ لك موقعًا واضحًا وسريعًا يظهر في نتائج البحث ويجلب لك الاتصالات وطلبات الأسعار، مع إمكانية اللقاء المباشر في المدينة.",
+    ["موقع تعريفي لنشاطك ابتداءً من 3500 درهم", "تحسين الظهور في بحث Google بالدار البيضاء", "دعم اللغات: العربية والفرنسية والإنجليزية", "ربط واتساب والهاتف وخريطة Google", "إمكانية الاجتماع المباشر في الدار البيضاء", "صيانة شهرية اختيارية من 300 إلى 500 درهم"],
+    [{ q: "هل يمكن اللقاء وجهًا لوجه في الدار البيضاء؟", a: "نعم، أنا مقيم في الدار البيضاء ويمكن عقد لقاء مباشر لتحديد المشروع، إضافة إلى التواصل بالهاتف أو واتساب." }, { q: "كم يكلف إنشاء موقع إلكتروني؟", a: "يبدأ الموقع التعريفي من 3500 درهم، والمتجر الإلكتروني من 8000 درهم، والتطبيقات حسب الطلب بعرض سعر مفصل." }],
+    "إنشاء موقع إلكتروني في الدار البيضاء ابتداءً من 3500 درهم | Najah Web", "إنشاء موقع إلكتروني في الدار البيضاء: موقع تعريفي، متجر إلكتروني وتطبيق ويب. مطور ويب مستقل، عرض سعر مجاني خلال 24 ساعة.",
+    ["إنشاء موقع إلكتروني الدار البيضاء", "انشاء موقع الكتروني المغرب", "تصميم موقع الدار البيضاء", "مطور ويب الدار البيضاء"], { alt: { fr: "/creation-site-web-casablanca" } }),
+  ar("barmajat-tatbiqat-web-maroc", "برمجة التطبيقات", "برمجة تطبيقات الويب في المغرب",
+    "أطوّر تطبيقات ويب حسب الحاجة: أنظمة الحجز، فضاءات الزبائن، لوحات التحكم، إدارة المخزون وCRM، باستخدام تقنيات حديثة مثل React، مع فضاء إداري وتكوين على الاستعمال.",
+    ["دفتر تحملات مفصل قبل بدء التطوير", "تطوير حسب الطلب بتقنيات حديثة", "حسابات مستخدمين وفضاء إداري آمن", "ربط التطبيق بأدواتك الحالية", "تطويرات وإضافات بعد التسليم", "الكود المصدري ملك لك بعد التسليم والأداء"],
+    [{ q: "ما أنواع التطبيقات التي تطورها؟", a: "منصات الحجز، إدارة المخزون، CRM، فضاءات الزبائن، لوحات التحكم ومنتجات SaaS." }, { q: "كيف يتحدد السعر؟", a: "بعد نقاش لتحديد حاجتك أرسل لك عرض سعر مفصلًا ومجانيًا خلال 24 ساعة وبدون التزام." }],
+    "برمجة تطبيقات الويب في المغرب | تطبيق ويب حسب الطلب | Najah Web", "برمجة تطبيقات الويب في المغرب: تطبيقات حجز، إدارة مخزون، CRM ولوحات تحكم حسب الطلب. مطور Full Stack في الدار البيضاء، عرض سعر مجاني.",
+    ["برمجة تطبيقات الويب المغرب", "تطوير تطبيقات ويب الدار البيضاء", "مبرمج مواقع وتطبيقات المغرب", "برنامج تسيير حسب الطلب المغرب"], { accent: "violet", price: "حسب الطلب", delay: "حسب دفتر التحملات", alt: { fr: "/creation-application-web" } }),
+  ar("matjar-electroni-maroc", "متجر إلكتروني", "إنشاء متجر إلكتروني في المغرب",
+    "ابدأ البيع عبر الإنترنت في كل مدن المغرب: كتالوج منتجات، سلة شراء، أداء آمن، إدارة التوصيل والمخزون وتتبع الطلبات، في متجر سريع على الهاتف ومهيّأ لمحركات البحث.",
+    ["كتالوج منتجات غير محدود", "خيارات الأداء والتوصيل الملائمة للمغرب", "إدارة المخزون والطلبات", "تجربة شراء سريعة على الهاتف", "صفحات منتجات محسّنة لمحركات البحث", "جولتان من التعديلات مشمولتان"],
+    [{ q: "كم يكلف إنشاء متجر إلكتروني في المغرب؟", a: "يبدأ المتجر الإلكتروني من 8000 درهم، ويتوقف السعر النهائي على عدد المنتجات والميزات المطلوبة." }, { q: "هل أستطيع إدارة المنتجات بنفسي؟", a: "نعم، يتوفر فضاء إداري لإضافة المنتجات وتحديث الأسعار ومتابعة الطلبات." }],
+    "إنشاء متجر إلكتروني في المغرب ابتداءً من 8000 درهم | Najah Web", "إنشاء متجر إلكتروني في المغرب: كتالوج، أداء، توصيل وإدارة المخزون. مطور ويب مستقل في الدار البيضاء، عرض سعر مجاني خلال 24 ساعة.",
+    ["متجر إلكتروني المغرب", "إنشاء متجر الكتروني", "انشاء متجر الكتروني المغرب", "موقع بيع online المغرب"], { accent: "amber", price: "ابتداءً من 8000 درهم", delay: "من أسبوعين إلى 4 أسابيع", alt: { fr: "/creation-site-e-commerce" } }),
+  ar("thaman-tasmim-mawqi-web-maroc", "الأسعار", "ثمن تصميم موقع ويب في المغرب",
+    "يتوقف ثمن الموقع على ما يتضمنه. عندي، يبدأ الموقع التعريفي من 3500 درهم والمتجر الإلكتروني من 8000 درهم، وتُقدَّر التطبيقات حسب الطلب. وتتراوح الصيانة الشهرية بين 300 و500 درهم.",
+    ["موقع تعريفي: ابتداءً من 3500 درهم (5 إلى 8 صفحات)", "متجر إلكتروني: ابتداءً من 8000 درهم", "تطبيق حسب الطلب: بعرض سعر", "الصيانة والاستضافة: من 300 إلى 500 درهم شهريًا", "اسم النطاق والاستضافة مشمولان في السنة الأولى مع الموقع التعريفي", "عرض سعر مجاني خلال 24 ساعة وبدون التزام"],
+    [{ q: "ما الذي يؤثر على ثمن الموقع؟", a: "عدد الصفحات والميزات (الأداء، الحجز، الحسابات) وجهد التصميم والمحتوى الذي تقدمه بنفسك." }, { q: "هل توجد تكاليف خفية؟", a: "لا، يوضح عرض السعر ما هو مشمول وما ليس مشمولًا، مثل كتابة النصوص أو التصوير الاحترافي." }],
+    "ثمن تصميم موقع ويب في المغرب | الأسعار ابتداءً من 3500 درهم | Najah Web", "كم ثمن تصميم موقع ويب في المغرب؟ مواقع تعريفية من 3500 درهم، متاجر إلكترونية من 8000 درهم وتطبيقات حسب الطلب. أسعار واضحة.",
+    ["ثمن تصميم موقع ويب في المغرب", "سعر موقع الكتروني المغرب", "تكلفة انشاء موقع المغرب", "اسعار تصميم المواقع"], { alt: { fr: "/prix-creation-site-web-maroc" } }),
+  ar("sayb-site-web-maroc", "بالدارجة", "بغيتي تصايب site web فالمغرب؟",
+    "كنصايب ليك site web ديال بصح: موقع تعريفي، متجر online ولا application على قد الحاجة ديالك. واحد الموقع سريع، كيبان مزيان فالتيليفون وفGoogle، وبثمن واضح من غير مفاجآت.",
+    ["Site vitrine ابتداءً من 3500 درهم", "Boutique en ligne ابتداءً من 8000 درهم", "Application web على قد الحاجة: devis مجاني", "Domaine و hébergement فالعام الأول مع site vitrine", "التسليم من 7 حتى 10 أيام", "تواصل بسهولة عبر WhatsApp: ‎+212 6 63 39 40 14"],
+    [{ q: "شحال كيتكلف site web فالمغرب؟", a: "Site vitrine كيبدا من 3500 درهم، boutique en ligne من 8000 درهم، و application على قد الطلب كاين devis مجاني فـ 24 ساعة." }, { q: "واش تقدر تخدم معايا وأنا ماشي فالدار البيضاء؟", a: "إيه، الخدمة كاتمشي عن بعد بالتيليفون وWhatsApp وvisio، مع كل المدن ديال المغرب وحتى برا." }],
+    "تصايب site web فالمغرب | بثمن واضح ابتداءً من 3500 درهم | Najah Web", "بغيتي تصايب site web فالمغرب؟ Site vitrine من 3500 درهم، boutique en ligne وapplication web. مطور ويب فالدار البيضاء، devis مجاني فـ 24 ساعة.",
+    ["sayb site web Maroc", "صايب site web", "تصميم موقع بالدارجة", "site web Maroc darija", "développeur web Maroc"], { alt: { fr: "/creation-site-vitrine" } }),
+];

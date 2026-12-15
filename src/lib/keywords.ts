@@ -49,9 +49,25 @@ export const KW_SERVICES_WEB = [
   "intégration WhatsApp site web", "audit SEO gratuit Maroc", "Google Analytics configuration",
 ];
 
-export const KW_VILLES = ["Casablanca", "Rabat", "Marrakech", "Fès", "Tanger", "Agadir", "Kénitra", "Mohammedia", "Meknès", "Oujda", "Tétouan", "Salé"]
+export const KW_VILLES = ["Casablanca", "Rabat", "Marrakech", "Fès", "Tanger", "Agadir", "Kénitra", "Mohammedia", "Meknès", "Berrechid", "Settat", "El Jadida", "Oujda", "Tétouan", "Salé"]
   .flatMap((v) => [`création site web ${v}`, `développeur web ${v}`, `agence web ${v}`]);
 
-export const KW_ALL = uniq([...KW_CREATION, ...KW_VITRINE, ...KW_ECOMMERCE, ...KW_APPLICATION, ...KW_SERVICES_WEB, ...KW_VILLES]);
+export const KW_SECTEURS = [
+  "site web hôtel Maroc", "site web riad Maroc", "site web restaurant Casablanca", "site web pressing Casablanca",
+  "site web clinique Maroc", "site web cabinet médical", "site web avocat Maroc", "site web architecte Maroc",
+  "site web dentiste Maroc", "site web immobilier Maroc", "site réservation en ligne Maroc",
+];
+
+export const KW_EN = [
+  "web developer Morocco", "website design Casablanca", "freelance web developer Morocco",
+  "custom web application development Morocco", "e-commerce website Morocco", "website cost Morocco",
+];
+
+export const KW_AR = [
+  "تصميم مواقع الويب المغرب", "إنشاء موقع إلكتروني الدار البيضاء", "برمجة تطبيقات الويب المغرب",
+  "متجر إلكتروني المغرب", "ثمن تصميم موقع ويب في المغرب", "sayb site web Maroc",
+];
+
+export const KW_ALL = uniq([...KW_SECTEURS, ...KW_EN, ...KW_AR, ...KW_CREATION, ...KW_VITRINE, ...KW_ECOMMERCE, ...KW_APPLICATION, ...KW_SERVICES_WEB, ...KW_VILLES]);
 
 export const kw = (...groups: string[][]) => uniq(groups.flat()).join(", ");

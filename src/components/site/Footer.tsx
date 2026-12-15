@@ -79,6 +79,14 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                to="/ressources"
+                className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+              >
+                Toutes nos pages et villes
+              </Link>
+            </li>
           </ul>
         </div>
 
