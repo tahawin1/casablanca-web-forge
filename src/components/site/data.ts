@@ -293,6 +293,7 @@ export type ServiceLandingInfo = {
   accent: Accent;
   features: string[];
   faqs: { q: string; a: string }[];
+  extra?: "seo-aeo-geo";
 };
 
 export const serviceLandings: ServiceLandingInfo[] = [

@@ -8,12 +8,13 @@ import { Magnetic } from "./Magnetic";
 import { accentStyles } from "./accent";
 import { PHONE, PHONE_TEL, PHONE_WA, type ServiceLandingInfo } from "./data";
 import { landingPages } from "./landing-pages";
+import { SeoAeoGeo } from "./SeoAeoGeo";
 import type { LandingPage, Lang } from "./landing-types";
 
 const L: Record<Lang, Record<string, string>> = {
-  fr: { included: "Ce qui est inclus", get: "Ce que vous obtenez", deliv: "Livré en", call: "Appelez-moi :", faq: "Questions fréquentes", talk: "Parlons de votre projet", free: "Devis gratuit sous 24h, sans engagement.", quote: "Demander un devis", examples: "Voir des exemples", see: "Voir aussi", wa: "Bonjour, je souhaite un devis pour :" },
-  en: { included: "What is included", get: "What you get", deliv: "Delivered in", call: "Call me:", faq: "Frequently asked questions", talk: "Let's talk about your project", free: "Free quote within 24 hours, no commitment.", quote: "Request a quote", examples: "See examples", see: "See also", wa: "Hello, I would like a quote for:" },
-  ar: { included: "ما الذي يتضمنه", get: "ما ستحصل عليه", deliv: "مدة التسليم:", call: "اتصل بي:", faq: "الأسئلة الشائعة", talk: "لنتحدث عن مشروعك", free: "عرض سعر مجاني خلال 24 ساعة وبدون التزام.", quote: "اطلب عرض سعر", examples: "شاهد أمثلة", see: "اطّلع أيضًا على", wa: "مرحبا، أرغب في عرض سعر لـ:" },
+  fr: { quick: "Réponse rapide", included: "Ce qui est inclus", get: "Ce que vous obtenez", deliv: "Livré en", call: "Appelez-moi :", faq: "Questions fréquentes", talk: "Parlons de votre projet", free: "Devis gratuit sous 24h, sans engagement.", quote: "Demander un devis", examples: "Voir des exemples", see: "Voir aussi", wa: "Bonjour, je souhaite un devis pour :" },
+  en: { quick: "Quick answer", included: "What is included", get: "What you get", deliv: "Delivered in", call: "Call me:", faq: "Frequently asked questions", talk: "Let's talk about your project", free: "Free quote within 24 hours, no commitment.", quote: "Request a quote", examples: "See examples", see: "See also", wa: "Hello, I would like a quote for:" },
+  ar: { quick: "إجابة سريعة", included: "ما الذي يتضمنه", get: "ما ستحصل عليه", deliv: "مدة التسليم:", call: "اتصل بي:", faq: "الأسئلة الشائعة", talk: "لنتحدث عن مشروعك", free: "عرض سعر مجاني خلال 24 ساعة وبدون التزام.", quote: "اطلب عرض سعر", examples: "شاهد أمثلة", see: "اطّلع أيضًا على", wa: "مرحبا، أرغب في عرض سعر لـ:" },
 };
 
 export function ServiceLanding({ service }: { service: ServiceLandingInfo & Partial<LandingPage> }) {
@@ -54,6 +55,17 @@ export function ServiceLanding({ service }: { service: ServiceLandingInfo & Part
             </Magnetic>
           </div>
         </PageHero>
+
+        {service.faqs[0] && (
+          <section data-speakable className="mx-auto max-w-4xl px-5 pt-12">
+            <div className="rounded-2xl border border-border bg-card/50 p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">{t.quick}</p>
+              <p className="mt-3 text-base font-semibold">{service.faqs[0].q}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{service.faqs[0].a}</p>
+            </div>
+          </section>
+        )}
+        {service.extra === "seo-aeo-geo" && <SeoAeoGeo lang={lang} />}
 
         <section className="mx-auto max-w-4xl px-5 py-20">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-primary">

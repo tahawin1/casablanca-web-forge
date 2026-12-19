@@ -37,6 +37,19 @@ export function landingHead(p: LandingPage) {
           mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          url,
+          name: p.metaTitle,
+          inLanguage: p.lang,
+          dateModified: "2026-12-19",
+          isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+          speakable: { "@type": "SpeakableSpecification", cssSelector: ["[data-speakable]"] },
+        }),
+      },
       { type: "application/ld+json", children: JSON.stringify(breadcrumbLd([{ name: HOME[p.lang], path: "/" }, { name: p.eyebrow, path: p.path }])) },
     ],
   };

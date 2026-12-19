@@ -9,6 +9,21 @@ const q = (n: string) => ({
 // ---------- Services web ----------
 export const frServices: LandingPage[] = [
   mk({
+    group: "service", slug: "referencement-ia-geo-aeo-maroc", eyebrow: "SEO · AEO · GEO", accent: "violet", extra: "seo-aeo-geo",
+    title: "Être visible sur Google et dans les IA : SEO, AEO et GEO au Maroc",
+    intro: "Vos clients ne cherchent plus seulement sur Google : ils posent aussi la question à ChatGPT, Claude, Perplexity ou à l'aperçu IA de Google. Je prépare votre site pour apparaître dans la liste, être cité comme réponse et être mentionné par les IA.",
+    price: "sur devis", delay: "résultats progressifs",
+    features: ["Audit de visibilité : Google, aperçus IA et assistants (ChatGPT, Claude, Perplexity, Gemini)", "SEO : balises, vitesse, pages par service et par ville, Google Business Profile", "AEO : blocs de réponse courts, FAQ et données structurées (FAQPage, Service, Breadcrumb)", "GEO : fichiers llms.txt, présentation claire et cohérente de votre entreprise, accès autorisé aux robots IA", "Contenus factuels et utiles, que les IA peuvent citer sans les déformer", "Suivi : Google Search Console et tests de questions réelles posées aux IA"],
+    faqs: [
+      { q: "Quelle est la différence entre SEO, AEO et GEO ?", a: "Le SEO vous place dans la liste des résultats Google. L'AEO (Answer Engine Optimization) vise à ce que votre réponse soit affichée directement, par exemple dans l'aperçu IA de Google. Le GEO (Generative Engine Optimization) vise à ce que des IA comme ChatGPT, Claude ou Perplexity mentionnent et recommandent votre entreprise." },
+      { q: "Peut-on garantir d'être cité par ChatGPT ou Claude ?", a: "Non, personne ne peut le garantir : les IA choisissent leurs sources elles-mêmes. On peut en revanche augmenter nettement vos chances avec un site clair, des informations cohérentes, des avis clients et des contenus que les IA savent lire et citer." },
+      { q: "Le SEO classique est-il encore utile ?", a: "Oui, c'est la base. Les IA s'appuient largement sur des sites bien référencés et bien structurés. SEO, AEO et GEO se renforcent mutuellement." },
+    ],
+    t: "SEO, AEO et GEO au Maroc : être visible sur Google et dans les IA | Najah Web", d: "Soyez dans la liste Google, cité en réponse et mentionné par ChatGPT, Claude et Perplexity. SEO, AEO et GEO au Maroc par un développeur web à Casablanca. Audit gratuit.",
+    k: ["GEO Maroc", "AEO Maroc", "référencement IA Maroc", "référencement ChatGPT", "être cité par ChatGPT", "optimisation moteurs génératifs", "SEO IA Casablanca", "AI Overview Google SEO", "llms.txt", "visibilité IA entreprise Maroc"],
+    alt: { en: "/en/ai-search-visibility-seo-geo-morocco" },
+  }),
+  mk({
     group: "service", slug: "developpeur-web-freelance-maroc", eyebrow: "Développeur freelance",
     title: "Développeur web freelance au Maroc",
     intro: "Un seul interlocuteur, de l'idée à la mise en ligne : je suis développeur web freelance à Casablanca et je réalise votre site vitrine, votre boutique en ligne ou votre application sur mesure, avec un prix clair et un devis sous 24h.",
