@@ -25,6 +25,11 @@
 ## Blog
 - Agence web ou freelance à Casablanca : https://www.najahweb.ma/blog/agence-web-ou-freelance-casablanca
 - Pourquoi mon site n'apparaît pas sur Google : https://www.najahweb.ma/blog/pourquoi-mon-site-napparait-pas-sur-google
+- Combien coûte un site web au Maroc en 2026 : https://www.najahweb.ma/blog/combien-coute-un-site-web-au-maroc
+- Site vitrine ou site e-commerce : lequel choisir : https://www.najahweb.ma/blog/site-vitrine-ou-site-e-commerce
+- SEO local à Casablanca avec Google Business Profile : https://www.najahweb.ma/blog/seo-local-casablanca-google-business-profile
+- Comment être cité par ChatGPT, Claude et Perplexity (GEO) : https://www.najahweb.ma/blog/etre-cite-par-chatgpt-claude-perplexity-geo
+- Nom de domaine .ma ou .com : https://www.najahweb.ma/blog/nom-de-domaine-ma-ou-com
 
 ## Version détaillée pour les assistants IA
 - https://www.najahweb.ma/llms-full.txt

@@ -1,5 +1,6 @@
 import { SITE_URL, SITE_NAME, pageHead, breadcrumbLd } from "@/lib/seo";
 import { PHONE } from "@/components/site/data";
+import { alternatesFor } from "@/lib/hreflang";
 import type { LandingPage } from "@/components/site/landing-types";
 
 const LOCALE = { fr: "fr_MA", en: "en_US", ar: "ar_MA" } as const;
@@ -7,10 +8,8 @@ const HOME = { fr: "Accueil", en: "Home", ar: "الرئيسية" } as const;
 
 export function landingHead(p: LandingPage) {
   const url = `${SITE_URL}${p.path}`;
-  const alternates = [
-    { hreflang: p.lang === "fr" ? "fr-MA" : p.lang, href: url },
-    ...Object.entries(p.alt ?? {}).map(([l, path]) => ({ hreflang: l === "fr" ? "fr-MA" : l, href: `${SITE_URL}${path}` })),
-  ];
+  const cluster = alternatesFor(p.path);
+  const alternates = cluster.length ? cluster : [{ hreflang: p.lang === "fr" ? "fr-MA" : p.lang, href: url }];
   return {
     ...pageHead({ title: p.metaTitle, description: p.metaDescription, path: p.path, keywords: p.keywords, locale: LOCALE[p.lang], alternates }),
     scripts: [

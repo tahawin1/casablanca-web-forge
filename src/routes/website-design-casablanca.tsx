@@ -7,6 +7,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { Magnetic } from "@/components/site/Magnetic";
 import { PHONE, PHONE_TEL, PHONE_WA } from "@/components/site/data";
 import { pageHead, breadcrumbLd } from "@/lib/seo";
+import { alternatesFor } from "@/lib/hreflang";
 
 export const Route = createFileRoute("/website-design-casablanca")({
   head: () => ({
@@ -15,6 +16,7 @@ export const Route = createFileRoute("/website-design-casablanca")({
       description:
         "Professional website design and development in Casablanca, Morocco: business websites, online stores and custom web apps. Fast delivery, free quote within 24h.",
       path: "/website-design-casablanca",
+    alternates: alternatesFor("/website-design-casablanca"),
     }),
     scripts: [
       {

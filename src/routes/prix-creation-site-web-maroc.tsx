@@ -8,6 +8,7 @@ import { Magnetic } from "@/components/site/Magnetic";
 import { accentStyles } from "@/components/site/accent";
 import { services, maintenance } from "@/components/site/data";
 import { pageHead, breadcrumbLd } from "@/lib/seo";
+import { alternatesFor } from "@/lib/hreflang";
 
 const faqs = [
   {
@@ -39,6 +40,7 @@ export const Route = createFileRoute("/prix-creation-site-web-maroc")({
       description:
         "Combien coûte un site web au Maroc ? Tarifs réels pour un site vitrine, une boutique en ligne ou une application sur mesure, sans frais cachés. Devis gratuit sous 24h.",
       path: "/prix-creation-site-web-maroc",
+    alternates: alternatesFor("/prix-creation-site-web-maroc"),
     }),
     scripts: [
       {
