@@ -326,6 +326,18 @@ export const serviceLandings: ServiceLandingInfo[] = [
         q: "Puis-je ajouter une boutique en ligne plus tard ?",
         a: "Oui, un site vitrine peut évoluer vers une boutique en ligne par la suite, sans tout reconstruire depuis zéro.",
       },
+      {
+        q: "Combien coûte la création d'un site vitrine au Maroc ?",
+        a: "Chez Najah Web, un site vitrine démarre à 2 450 DH : 5 à 8 pages, design adapté au mobile, référencement local de base, nom de domaine et hébergement la première année. Le devis est gratuit sous 24h.",
+      },
+      {
+        q: "Faites-vous la création de site vitrine en dehors de Casablanca ?",
+        a: "Oui. Je suis basé à Casablanca et je crée des sites vitrines pour des clients partout au Maroc, à distance par téléphone, WhatsApp et visioconférence.",
+      },
+      {
+        q: "Mon site vitrine sera-t-il visible sur Google ?",
+        a: "Il est livré avec les bases du référencement : titres, descriptions, version mobile, vitesse et sitemap. La position dépend ensuite de la concurrence, de votre fiche Google Business Profile, des avis et du temps : elle ne peut pas être garantie.",
+      },
     ],
   },
   {
@@ -356,6 +368,18 @@ export const serviceLandings: ServiceLandingInfo[] = [
       {
         q: "Est-ce que je peux gérer mes stocks moi-même ?",
         a: "Oui, une interface d'administration vous permet d'ajouter des produits, gérer les stocks et suivre les commandes sans compétence technique.",
+      },
+      {
+        q: "Combien coûte la création d'une boutique en ligne au Maroc ?",
+        a: "La création d'un site e-commerce démarre à 5 600 DH chez Najah Web : catalogue, panier, paiement, livraison et gestion des commandes. Le prix final dépend du nombre de produits et des fonctionnalités, avec un devis gratuit sous 24h.",
+      },
+      {
+        q: "Combien de temps faut-il pour créer un site e-commerce ?",
+        a: "Comptez 2 à 4 semaines, selon le nombre de produits à intégrer et la rapidité avec laquelle vous fournissez photos et descriptions.",
+      },
+      {
+        q: "Créez-vous des boutiques en ligne en dehors de Casablanca ?",
+        a: "Oui, partout au Maroc. Le projet se mène à distance, et la livraison de vos commandes peut couvrir l'ensemble du pays avec le transporteur de votre choix.",
       },
     ],
   },
