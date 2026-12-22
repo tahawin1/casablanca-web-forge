@@ -1,4 +1,5 @@
-import { Phone, MessageCircle, MapPin, Mail } from "lucide-react";
+import { Phone, MessageCircle, MapPin, Mail, Star } from "lucide-react";
+import { GOOGLE_REVIEW_URL } from "@/lib/business";
 import { Link } from "@tanstack/react-router";
 import { PHONE, PHONE_TEL, PHONE_WA, cities, serviceLandings } from "./data";
 
@@ -118,6 +119,18 @@ export function Footer() {
             <li className="flex items-center gap-2">
               <MapPin className="h-4 w-4 text-violet" /> Casablanca, Maroc
             </li>
+            {GOOGLE_REVIEW_URL && (
+              <li>
+                <a
+                  href={GOOGLE_REVIEW_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:text-foreground"
+                >
+                  <Star className="h-4 w-4 text-amber" /> Laisser un avis Google
+                </a>
+              </li>
+            )}
           </ul>
         </div>
 
