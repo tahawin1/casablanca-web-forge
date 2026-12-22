@@ -31,6 +31,12 @@
 - Comment être cité par ChatGPT, Claude et Perplexity (GEO) : https://www.najahweb.ma/blog/etre-cite-par-chatgpt-claude-perplexity-geo
 - Nom de domaine .ma ou .com : https://www.najahweb.ma/blog/nom-de-domaine-ma-ou-com
 
+## Études de cas
+- Pressing Zerktouni (Casablanca, commande en ligne) : https://www.najahweb.ma/realisations/pressing-zerktouni
+- Hôtel Ryad (Nador, site vitrine) : https://www.najahweb.ma/realisations/hotel-ryad
+- Taj Auto Accessoire (Casablanca, boutique en ligne) : https://www.najahweb.ma/realisations/taj-auto-accessoire
+- NeuralPulse (blog IA et robotique bilingue) : https://www.najahweb.ma/realisations/neuralpulse
+
 ## Version détaillée pour les assistants IA
 - https://www.najahweb.ma/llms-full.txt
 

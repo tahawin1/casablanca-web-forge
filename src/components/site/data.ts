@@ -101,6 +101,11 @@ export const projects: Project[] = [
     summary:
       "Spécialiste des accessoires automobiles premium. Catalogue par collections et par marques, promotions et commande simplifiée.",
     highlights: ["Catalogue filtrable", "Collections & promos", "Commande rapide"],
+    caseStudySlug: "taj-auto-accessoire",
+    challenge:
+      "Présenter en ligne un catalogue d'accessoires automobiles (housses, tapis, cache-volants et plus) et permettre à chaque client de trouver rapidement le produit adapté à sa voiture.",
+    solution:
+      "Une boutique en ligne organisée par collections, catégories et marques, avec les promotions et les nouveautés mises en avant, les prix affichés, ainsi qu'une page de contact et de localisation à Casablanca.",
   },
   {
     name: "Hôtel Ryad",
@@ -135,6 +140,22 @@ export const projects: Project[] = [
     solution:
       "Un site avec prise de commande en ligne, une grille tarifaire par service claire et à jour, la mise en avant du service express 6h et du ramassage/livraison gratuits, et une structure optimisée pour le référencement local (« pressing Casablanca », « nettoyage à sec Zerktouni »).",
     techUsed: ["React", "Vite", "Tailwind CSS", "Vercel"],
+  },
+  {
+    name: "NeuralPulse",
+    url: "https://www.qae100.com",
+    domain: "qae100.com",
+    city: "International",
+    type: "Blog média bilingue · IA & robotique",
+    image: "/portfolio/neuralpulse.webp",
+    summary:
+      "Blog consacré à l'intelligence artificielle et à la robotique, en anglais et en français, avec un design sombre, des articles classés par thème et une newsletter.",
+    highlights: ["Bilingue EN / FR", "Articles par thème", "Design sombre animé"],
+    caseStudySlug: "neuralpulse",
+    challenge:
+      "Créer un média en ligne lisible et moderne pour publier des articles sur l'IA, la robotique, la vision par ordinateur et l'industrie 4.0, en deux langues.",
+    solution:
+      "Un blog bilingue avec une page d'accueil animée, des articles mis en avant, une navigation par domaines, des pages À propos et Contact et une inscription à la newsletter.",
   },
 ];
 
