@@ -8,6 +8,7 @@ import { Magnetic } from "./Magnetic";
 import { accentStyles } from "./accent";
 import { PHONE, PHONE_TEL, PHONE_WA, type ServiceLandingInfo } from "./data";
 import { landingPages } from "./landing-pages";
+import { ProofBlock } from "./ProofBlock";
 import { SeoAeoGeo } from "./SeoAeoGeo";
 import type { LandingPage, Lang } from "./landing-types";
 
@@ -95,6 +96,8 @@ export function ServiceLanding({ service }: { service: ServiceLandingInfo & Part
             </div>
           </div>
         </section>
+
+        {lang === "fr" && <ProofBlock slug={service.slug} />}
 
         {related.length > 0 && (
           <nav aria-label={t.see} className="mx-auto max-w-4xl px-5 pb-4">

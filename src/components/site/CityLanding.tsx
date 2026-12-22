@@ -6,6 +6,7 @@ import { PageHero } from "./PageHero";
 import { Reveal } from "./Reveal";
 import { Magnetic } from "./Magnetic";
 import { accentStyles } from "./accent";
+import { ProofBlock } from "./ProofBlock";
 import { services, PHONE, PHONE_TEL, PHONE_WA, type CityInfo } from "./data";
 
 export function CityLanding({ city }: { city: CityInfo }) {
@@ -41,6 +42,8 @@ export function CityLanding({ city }: { city: CityInfo }) {
             </Magnetic>
           </div>
         </PageHero>
+
+        <ProofBlock slug={city.slug} />
 
         <section className="mx-auto max-w-6xl px-5 py-20">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-primary">Offres</p>
