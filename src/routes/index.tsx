@@ -1,3 +1,4 @@
+import { SAME_AS, GOOGLE_PROFILE_URL } from "@/lib/business";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, type MouseEvent } from "react";
 import { Phone, MessageCircle, MapPin, ArrowRight, Gauge, Clock, ShieldCheck } from "lucide-react";
@@ -61,6 +62,8 @@ export const Route = createFileRoute("/")({
             "Cybersécurité",
           ],
           knowsLanguage: ["fr", "ar"],
+          ...(SAME_AS.length ? { sameAs: SAME_AS } : {}),
+          ...(GOOGLE_PROFILE_URL ? { hasMap: GOOGLE_PROFILE_URL } : {}),
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Services Najah Web",
