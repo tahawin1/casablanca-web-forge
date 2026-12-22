@@ -118,6 +118,8 @@ function Index() {
             alt="Vue nocturne de Casablanca avec une trame numérique lumineuse"
             width={1600}
             height={1104}
+            fetchPriority="high"
+            decoding="async"
             className="absolute inset-0 h-full w-full object-cover opacity-40"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/85 to-background" />

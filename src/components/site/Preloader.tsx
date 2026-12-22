@@ -11,7 +11,15 @@ export function Preloader() {
   const lineRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // Écran de chargement : une seule fois par session, jamais pour les visiteurs sensibles au mouvement.
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem("nw-preloader") === "1";
+      sessionStorage.setItem("nw-preloader", "1");
+    } catch {
+      /* stockage indisponible */
+    }
+    if (seen || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setMounted(false);
       return;
     }
@@ -20,16 +28,16 @@ export function Preloader() {
     tl.fromTo(
       logoRef.current,
       { opacity: 0, y: 14 },
-      { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" },
     )
       .fromTo(
         lineRef.current,
         { scaleX: 0 },
-        { scaleX: 1, duration: 0.5, ease: "power3.out" },
+        { scaleX: 1, duration: 0.3, ease: "power3.out" },
         "-=0.25",
       )
-      .to({}, { duration: 0.45 })
-      .to(overlayRef.current, { opacity: 0, duration: 0.6, ease: "power2.inOut" });
+      .to({}, { duration: 0.1 })
+      .to(overlayRef.current, { opacity: 0, duration: 0.3, ease: "power2.inOut" });
 
     return () => {
       tl.kill();
