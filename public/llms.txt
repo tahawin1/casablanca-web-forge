@@ -36,6 +36,7 @@
 - Hôtel Ryad (Nador, site vitrine) : https://www.najahweb.ma/realisations/hotel-ryad
 - Taj Auto Accessoire (Casablanca, boutique en ligne) : https://www.najahweb.ma/realisations/taj-auto-accessoire
 - NeuralPulse (blog IA et robotique bilingue) : https://www.najahweb.ma/realisations/neuralpulse
+- Zuoss Shop (boutique en ligne) : https://www.najahweb.ma/realisations/zuoss-shop
 
 ## Version détaillée pour les assistants IA
 - https://www.najahweb.ma/llms-full.txt

@@ -81,31 +81,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Volt Sports Water",
-    url: "https://www.voltsportswater.com",
-    domain: "voltsportswater.com",
-    city: "International",
-    type: "Site de marque · Abonnement",
-    image: "/portfolio/volt.webp",
-    summary:
-      "Marque de boissons fonctionnelles installées en salle de sport. Site de marque avec page produit, test d'hydratation et demande d'offre pour les clubs.",
-    highlights: ["Identité de marque forte", "Formulaire d'offre B2B", "Page test interactive"],
-  },
-  {
-    name: "Taj Auto Accessoire",
-    url: "https://www.tajautoaccessoire.com",
-    domain: "tajautoaccessoire.com",
+    name: "Pressing Zerktouni",
+    url: "https://www.pressingzerktouni.com",
+    domain: "pressingzerktouni.com",
     city: "Casablanca",
-    type: "Boutique en ligne",
-    image: "/portfolio/taj.webp",
+    type: "Service local · Commande en ligne",
+    image: "/portfolio/pressing.webp",
     summary:
-      "Spécialiste des accessoires automobiles premium. Catalogue par collections et par marques, promotions et commande simplifiée.",
-    highlights: ["Catalogue filtrable", "Collections & promos", "Commande rapide"],
-    caseStudySlug: "taj-auto-accessoire",
+      "Pressing du Bd Mohamed Zerktouni. Prise de commande en ligne, service express 6h, ramassage et livraison gratuits.",
+    highlights: ["Commande en ligne", "Tarifs par service", "SEO local Casablanca"],
+    caseStudySlug: "pressing-zerktouni",
     challenge:
-      "Présenter en ligne un catalogue d'accessoires automobiles (housses, tapis, cache-volants et plus) et permettre à chaque client de trouver rapidement le produit adapté à sa voiture.",
+      "Le pressing recevait ses commandes uniquement par téléphone ou en boutique, sans grille tarifaire claire en ligne, et restait invisible sur Google face à des concurrents mieux référencés sur les recherches locales à Casablanca.",
     solution:
-      "Une boutique en ligne organisée par collections, catégories et marques, avec les promotions et les nouveautés mises en avant, les prix affichés, ainsi qu'une page de contact et de localisation à Casablanca.",
+      "Un site avec prise de commande en ligne, une grille tarifaire par service claire et à jour, la mise en avant du service express 6h et du ramassage/livraison gratuits, et une structure optimisée pour le référencement local (« pressing Casablanca », « nettoyage à sec Zerktouni »).",
+    techUsed: ["React", "Vite", "Tailwind CSS", "Vercel"],
   },
   {
     name: "Hôtel Ryad",
@@ -125,23 +115,6 @@ export const projects: Project[] = [
     techUsed: ["React", "Vite", "Tailwind CSS", "Vercel"],
   },
   {
-    name: "Pressing Zerktouni",
-    url: "https://www.pressingzerktouni.com",
-    domain: "pressingzerktouni.com",
-    city: "Casablanca",
-    type: "Service local · Commande en ligne",
-    image: "/portfolio/pressing.webp",
-    summary:
-      "Pressing du Bd Mohamed Zerktouni. Prise de commande en ligne, service express 6h, ramassage et livraison gratuits.",
-    highlights: ["Commande en ligne", "Tarifs par service", "SEO local Casablanca"],
-    caseStudySlug: "pressing-zerktouni",
-    challenge:
-      "Le pressing recevait ses commandes uniquement par téléphone ou en boutique, sans grille tarifaire claire en ligne, et restait invisible sur Google face à des concurrents mieux référencés sur les recherches locales à Casablanca.",
-    solution:
-      "Un site avec prise de commande en ligne, une grille tarifaire par service claire et à jour, la mise en avant du service express 6h et du ramassage/livraison gratuits, et une structure optimisée pour le référencement local (« pressing Casablanca », « nettoyage à sec Zerktouni »).",
-    techUsed: ["React", "Vite", "Tailwind CSS", "Vercel"],
-  },
-  {
     name: "NeuralPulse",
     url: "https://www.qae100.com",
     domain: "qae100.com",
@@ -156,6 +129,49 @@ export const projects: Project[] = [
       "Créer un média en ligne lisible et moderne pour publier des articles sur l'IA, la robotique, la vision par ordinateur et l'industrie 4.0, en deux langues.",
     solution:
       "Un blog bilingue avec une page d'accueil animée, des articles mis en avant, une navigation par domaines, des pages À propos et Contact et une inscription à la newsletter.",
+  },
+  {
+    name: "Taj Auto Accessoire",
+    url: "https://www.tajautoaccessoire.com",
+    domain: "tajautoaccessoire.com",
+    city: "Casablanca",
+    type: "Boutique en ligne",
+    image: "/portfolio/taj.webp",
+    summary:
+      "Spécialiste des accessoires automobiles premium. Catalogue par collections et par marques, promotions et commande simplifiée.",
+    highlights: ["Catalogue filtrable", "Collections & promos", "Commande rapide"],
+    caseStudySlug: "taj-auto-accessoire",
+    challenge:
+      "Présenter en ligne un catalogue d'accessoires automobiles (housses, tapis, cache-volants et plus) et permettre à chaque client de trouver rapidement le produit adapté à sa voiture.",
+    solution:
+      "Une boutique en ligne organisée par collections, catégories et marques, avec les promotions et les nouveautés mises en avant, les prix affichés, ainsi qu'une page de contact et de localisation à Casablanca.",
+  },
+  {
+    name: "Volt Sports Water",
+    url: "https://www.voltsportswater.com",
+    domain: "voltsportswater.com",
+    city: "International",
+    type: "Site de marque · Abonnement",
+    image: "/portfolio/volt.webp",
+    summary:
+      "Marque de boissons fonctionnelles installées en salle de sport. Site de marque avec page produit, test d'hydratation et demande d'offre pour les clubs.",
+    highlights: ["Identité de marque forte", "Formulaire d'offre B2B", "Page test interactive"],
+  },
+  {
+    name: "Zuoss Shop",
+    url: "https://www.zuoss.shop",
+    domain: "zuoss.shop",
+    city: "Maroc",
+    type: "Boutique en ligne · Jeux numériques",
+    image: "/portfolio/zuoss.webp",
+    summary:
+      "Boutique en ligne de produits numériques pour les joueurs : catalogue par plateforme, cartes cadeaux, panier et espace client.",
+    highlights: ["Catalogue par catégories", "Panier et connexion", "Design sombre gaming"],
+    caseStudySlug: "zuoss-shop",
+    challenge:
+      "Présenter en ligne une offre de produits numériques variée et permettre aux joueurs de trouver rapidement ce qu'ils cherchent.",
+    solution:
+      "Une boutique avec catalogue par catégories, mises en avant et promotions, panier, espace de connexion et assistance par messagerie.",
   },
 ];
 
